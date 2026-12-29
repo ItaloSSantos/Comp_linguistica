@@ -25,6 +25,6 @@ Eye tracking: desenvolvimento e avaliação de uma plataforma de baixo custo par
 
 ## Estado atual
 
-O projeto encontra-se na etapa de revisão bibliográfica e levantamento de métodos e tecnologias relacionados às duas frentes de investigação. Na análise de corpus, estão sendo estudadas técnicas de processamento, busca e análise distribucional de dados linguísticos. No eixo de eye tracking, a revisão concentra-se nos métodos de aquisição e processamento de imagens oculares, detecção da pupila, calibração e estimativa do olhar, com atenção especial às possibilidades de implementação de uma plataforma de baixo custo.
+O projeto encontra-se na etapa de revisão bibliográfica e levantamento de métodos e tecnologias relacionados às duas frentes de investigação. Na análise de corpus, estão sendo estudadas técnicas de processamento, busca e análise distribucional de dados linguísticos. No eixo de _eye tracking_, a revisão concentra-se nos métodos de aquisição e processamento de imagens oculares, detecção da pupila, calibração e estimativa do olhar, com foco em uma plataforma de baixo custo.
 
 Essa etapa tem como objetivo fundamentar as decisões metodológicas e técnicas que orientarão o desenvolvimento das ferramentas.
