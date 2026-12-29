@@ -1,5 +1,11 @@
 # Ferramentas computacionais para a documentação e análise linguística da língua Kaingang
 
+## Navegação
+
+[![Início](docs/assets/nav/inicio.svg)](README.md) [**Início**](README.md) · [![Revisão bibliográfica](docs/assets/nav/revisao.svg)](docs/revisao/README.md) [**Revisão bibliográfica**](docs/revisao/README.md) · [![Exemplos](docs/assets/nav/exemplos.svg)](docs/exemplos/README.md) [**Exemplos**](docs/exemplos/README.md)
+
+---
+
 Desenvolvimento e avaliação de ferramentas computacionais para apoiar a documentação e a análise linguística de línguas originárias, com foco inicial na língua Kaingang.
 
 ## Visão do projeto
