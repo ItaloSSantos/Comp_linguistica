@@ -1,4 +1,4 @@
-# Ferramentas computacionais para a documentação e análise linguística da língua Kaingang
+# Ferramentas computacionais para a documentação e análise linguística
 
 ## Navegação
 
