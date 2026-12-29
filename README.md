@@ -12,7 +12,7 @@ Desenvolvimento e avaliação de ferramentas computacionais para apoiar a docume
 
 O projeto contempla duas frentes de investigação complementares:
 
-Análise de corpus: desenvolvimento de ferramentas para organização e exploração de corpora linguísticos, incluindo busca lexical, concordâncias (KWIC), análise de frequências e coocorrências, identificação de padrões distribucionais e apoio à anotação linguística por ocorrência.
+Análise de corpus: desenvolvimento de ferramentas para organização e exploração de corpora linguísticos, incluindo busca lexical, concordâncias (palavra-chave em contexto), análise de frequências e coocorrências, identificação de padrões distribucionais e apoio à anotação linguística por ocorrência.
 
 Eye tracking: desenvolvimento e avaliação de uma plataforma de baixo custo para experimentos de leitura, envolvendo aquisição de imagens, detecção da pupila, calibração, estimativa do olhar e sincronização dos registros oculares com os estímulos linguísticos.
 
